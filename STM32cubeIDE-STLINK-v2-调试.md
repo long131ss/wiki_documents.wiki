@@ -22,7 +22,7 @@
 /home/jack/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.linux64_2.2.200.202503041107/tools/bin/STM32_Programmer_CLI   -c port=SWD freq=100   -w Motherboard_BL.bin 0x08005000   -v -rst
 
 ```
-## STM32CubeIDE Debug congigration
+## Debug Configrations
 1. Main页面配置建议
 - Project: Motherboard
 - C/C++ Application: Bootloader/Motherboard.elf
