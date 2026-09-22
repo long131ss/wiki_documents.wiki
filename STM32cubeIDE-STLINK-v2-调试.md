@@ -12,7 +12,7 @@
 ``
 结果如下,表示连接正确
 
-<img width="677" height="332" alt="Selection_059" src="https://github.com/user-attachments/assets/e8f536f4-08e2-4dc3-a0b3-47ec13b4417c" />
+<img width="500" alt="Selection_059" src="https://github.com/user-attachments/assets/e8f536f4-08e2-4dc3-a0b3-47ec13b4417c" />
 
 ## STM32CubeIED STLINK 烧录固件
 真正的生产镜像是 ```Bootloader/Motherboard_BL.bin```. ```crcPostBuild.bash``` 会把应用偏移到 0x800，并生成校验值和长度头部。因此通过 ST-LINK 直接烧录时，应该:```Bootloader/Motherboard_BL.bin``` 烧录地址：```0x08005000```
