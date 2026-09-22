@@ -1,11 +1,10 @@
 ## 主板端的接线
 <img width="500" alt="Selection_051" src="https://github.com/user-attachments/assets/c4703637-7a27-4dea-8012-195dfd32505f" />
-<br>
-<img width="500" alt="Selection_058" src="https://github.com/user-attachments/assets/2ef91eaa-76a0-4252-91c9-0005aeeb2e16" />
+<img width="500" alt="Selection_065" src="https://github.com/user-attachments/assets/54f7667e-ffea-47d1-9347-65c9155d3f3c" />
 <br>
 
-## STLink端的接线
-<img width="500" alt="Selection_057" src="https://github.com/user-attachments/assets/7d8eda12-6310-494d-8fc5-cc5bf7d55450" />
+##  STLink端的接线
+<img width="500" alt="Selection_064" src="https://github.com/user-attachments/assets/6a2049b2-37fa-4a8c-99e7-ed7fdc536dbc" />
 
 ## 校验连线是否正确
 ``
