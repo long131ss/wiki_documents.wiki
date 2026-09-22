@@ -36,7 +36,8 @@
 <br>
 3. Startup页面配置
 
-生产刷写的是带头部和校验的 Motherboard_BL.bin，而直接下载 Bootloader/Motherboard.elf 会让App部分校验失败.所以建议的配置如下:
+生产刷写的是带头部和校验的 Motherboard_BL.bin，而直接下载 Bootloader/Motherboard.elf 会让App部分校验失败.所以下载部分,通过命令烧录Motherboard_BL.bin,
+配置如下.
 - Download: false
 - Load symbols: true
 <img width="600" alt="Selection_062" src="https://github.com/user-attachments/assets/5c79f999-8584-4df8-b8c4-4c48c447abd1" />
