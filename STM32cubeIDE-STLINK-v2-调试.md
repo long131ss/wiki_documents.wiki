@@ -13,7 +13,7 @@
 
 ## ST-LINK 端接线
 
-按图连接 SWDIO、SWCLK、GND 和 3V3，并确保主板正常供电.
+按图连接 SWDIO、SWCLK、GND 和 VCC(3.3V)，并确保主板正常供电.
 
 <img width="500" alt="ST-LINK 端接线示意" src="https://github.com/user-attachments/assets/6a2049b2-37fa-4a8c-99e7-ed7fdc536dbc" />
 
