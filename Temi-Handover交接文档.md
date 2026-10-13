@@ -21,6 +21,7 @@ platform rk3588:master_delivery_30
 
 ## 相关的镜像文件(交叉编译环境/量产机器文件系统）
 [Robox相关镜像](https://roboteam.sharepoint.com/sites/Temi-China/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTemi%2DChina%2FShared%20Documents%2FEngineering%2FROBOX%2FImage&viewid=486d117c%2Df3e4%2D4cd7%2D9585%2D4800b1474db9&FolderCTID=0x012000F9FF01D93EDA6C469CDEE3271A7AEAEB)<br>
-<img width="500" alt="Selection_071" src="https://github.com/user-attachments/assets/4b180972-dbca-401c-9af8-7554b966661d" />
+<img width="600" alt="Selection_079" src="https://github.com/user-attachments/assets/12ca027e-542a-4981-a08f-76f08ef5c58a" />
+
 
 
